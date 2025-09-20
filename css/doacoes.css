@@ -1,0 +1,180 @@
+/* ----- Listagem de doações ----- */
+.listagem {
+  max-width: 1200px;
+  margin: 2rem auto 4rem;
+  padding: 0 2rem;
+}
+
+.listagem h1 {
+  font-family: var(--font-titulo);
+  font-size: var(--tam-font-titulo-principal);
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: var(--cor-black);
+}
+
+/* ----- Filtros ----- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.filters select,
+.filters .btn-buscar {
+  height: 45px;
+  border-radius: 8px;
+  font-family: var(--font-texto);
+  font-size: var(--tam-font-btn);
+}
+
+.filters select {
+  flex: 1 1 180px;
+  min-width: 180px;
+  max-width: 250px;
+  padding: 0 1rem;
+  background: rgba(255, 255, 254, 0.6);
+  color: rgba(0, 0, 5, 0.66);
+  border: none;
+  box-shadow: 2px 4px 10px 3px rgba(0, 0, 0, 0.15);
+}
+
+.btn-buscar {
+  flex: 0 0 auto;
+  padding: 0.75rem 2rem;
+  background: var(--cor-orange);
+  color: var(--cor-white);
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-buscar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ----- Grid de Doações ----- */
+.donations-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 350px);
+  gap: 2rem;
+}
+
+/* ----- Card de Doação ----- */
+.donation-card {
+  text-decoration: none;
+  width: 213px;
+  height: 304px;
+  flex-shrink: 0;
+  text-align: left;
+}
+
+.donation-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  border-radius: 7px;
+}
+
+.donation-card h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000005;
+  margin: 30px 0 8px 2px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.donation-card p {
+  font-size: 14px;
+  color: #000005;
+  margin: 0 0 6px 2px;
+  font-family: "PT Sans", sans-serif;
+}
+
+.donation-card .status {
+  display: flex;
+  align-items: center;
+  font-style: italic;
+  color: #000005;
+  font-size: 14px;
+  margin: 0 0 16px 2px;
+}
+
+.donation-card .status svg {
+  margin-right: 6px;
+}
+
+.donation-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* ----- Botão Ver Mais ----- */
+.more-donations {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.btn-ver-mais {
+  background: var(--cor-orange);
+  color: var(--cor-white);
+  font-weight: 700;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: var(--tam-font-btn);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-ver-mais:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ----- Responsividade ----- */
+/* 768px - funciona para tablets e smartphones */
+/* somente empilhar elementos verticalmente, centralizar e delimitar o tamanho dos elementos */
+
+@media (max-width: 768px) {
+  .filters {
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 2rem;
+  }
+
+  .filters select,
+  .filters .btn-buscar {
+    width: 100%;
+  }
+
+  .donations-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .donation-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .donation-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* manter a proporção da imagem */
+  }
+
+  .btn-ver-mais {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}

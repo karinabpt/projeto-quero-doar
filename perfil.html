@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfil | Quero Doar</title>
+    <!-- CSS Base e Específico -->
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/perfil.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=PT+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="menu">
+      <a class="logo" href="index.html">
+        <img src="imagens/logo/Logo.png" alt="Logo Quero Doar" />
+      </a>
+
+      <form class="search">
+        <div class="search-wrapper">
+          <img
+            src="imagens/icones/icone-lupa.png"
+            alt="Ícone de lupa para busca"
+          />
+          <input type="search" placeholder="Buscar doações ..." />
+        </div>
+      </form>
+      <!-- Navegação -->
+      <nav class="nav">
+        <a href="#">Quem Somos</a>
+        <a href="doacoes.html">Doações</a>
+        <a href="#">Chat</a>
+      </nav>
+      <!-- Perfil do Usuário *incluído -->
+      <div class="user-profile">
+        <img
+          src="imagens/usuario/foto-perfil.png"
+          alt="Avatar do usuário"
+          class="avatar"
+        />
+        <span>Olá, Marília</span>
+        <img
+          src="imagens/icones/icone-seta-perfil.png"
+          alt="Dropdown"
+          class="dropdown-icon"
+        />
+      </div>
+    </header>
+
+    <main class="container-profile">
+      <div class="profile__head">
+        <div class="user-wrap">
+          <img
+            class="avatar"
+            id="profileAvatar"
+            src="imagens/usuario/foto-perfil.png"
+            alt="Foto do usuário"
+          />
+          <div>
+            <h1 class="user-name">Marília</h1>
+            <p class="cidade">Novo Hamburgo – RS</p>
+            <p class="status">
+              <img
+                src="imagens/icones/icone-estrela.png"
+                alt="Ícone Estrela"
+              />4.8
+            </p>
+          </div>
+        </div>
+
+        <!-- Sino de notificações FIXO no canto direito do cabeçalho -->
+        <div class="notificacoes-checkbox">
+          <input type="checkbox" id="toggle" />
+          <label for="toggle" class="notification-label">
+            <!-- Ícone SVG do sino -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="icon-bell"
+            >
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+              <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+            </svg>
+          </label>
+
+          <!-- conteúdo da notificação -->
+          <div class="dropdown">
+            <h3>Notificações</h3>
+            <p><strong>Maria</strong> está interessada em uma doação sua.</p>
+            <p><strong>Joaquim</strong> está interessado em uma doação sua.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Abas -->
+      <nav class="tabs">
+        <a href="#" class="tab">Perfil</a>
+        <a href="#" class="tab active">Doações</a>
+        <a href="#" class="tab">Mensagens</a>
+        <a href="#" class="tab">Configurações</a>
+      </nav>
+
+      <!-- Itens Disponíveis para Doação -->
+      <section class="block">
+        <h2>Itens Disponíveis para Doação</h2>
+        <div class="item-card">
+          <div class="item-image">
+            <img
+              src="imagens/produtos-doacao/imagem-cadeira.png"
+              alt="cadeira de madeira"
+            />
+          </div>
+          <div class="item-content">
+            <div class="item-title">Cadeira de madeira</div>
+            <div class="item-description">
+              Cadeira de madeira em ótimo estado, pouco uso.
+            </div>
+            <div class="item-date">Postado no dia: 08 Ago 2025</div>
+          </div>
+          <div class="item-actions">
+            <span class="status-badge">Ativo</span>
+            <div class="buttons-group">
+              <a href="detalhes.html" class="btn-detalhes">
+                <img src="imagens/icones/icone-olho.png" alt="" /> Ver detalhes
+              </a>
+              <a href="#" class="btn-interessados">Interessados</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Histórico de Doações -->
+      <section class="block">
+        <h2>Histórico de Doações</h2>
+        <div class="history-item">
+          <div class="history-details">
+            <strong>Microondas Brastemp</strong><br />
+            Recebedor (a): Ângelo <br />
+            Local: Novo Hamburgo - RS<br />
+            Entregue no dia: 07 Ago 2025
+          </div>
+          <div class="item-actions">
+            <span class="history-status">Entregue</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Itens Recebidos -->
+      <section class="block">
+        <h2>Itens Recebidos</h2>
+        <div class="empty-state">Você não recebeu nenhum item ainda.</div>
+      </section>
+    </main>
+
+    <!-- checkbox chat -->
+    <input type="checkbox" id="toggle-chat" />
+
+    <!-- Botão flutuante -->
+    <label for="toggle-chat" class="chat-btn"
+      ><svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        fill="currentColor"
+        class="bi bi-chat-dots-fill"
+        viewBox="0 0 16 16"
+      >
+        <path
+          d="M16 8c0 3.866-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.584.296-1.925.864-4.181 1.234-.2.032-.352-.176-.273-.362.354-.836.674-1.95.77-2.966C.744 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7M5 8a1 1 0 1 0-2 0 1 1 0 0 0 2 0m4 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0m3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2"
+        /></svg
+    ></label>
+
+    <!-- Caixa de chat -->
+    <div class="chat-box">
+      <div class="chat-header">
+        <img src="imagens/usuario/avatar-angelo.png" alt="Avatar Angelo" />
+        Ângelo
+        <span class="status-chat"></span>
+      </div>
+
+      <div class="chat-messages">
+        <div class="message bot">Tudo combinado! Não vai demorar muito.</div>
+        <div class="message user">
+          Oi, acabou de chegar aqui na minha casa. Está funcionando super bem!
+        </div>
+      </div>
+
+      <div class="chat-input">
+        <input type="text" placeholder="Mensagem" disabled />
+        <button disabled>➤</button>
+      </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div class="newsletter">
+          <h3>Cadastre-se em nossa newsletter:</h3>
+          <form>
+            <input type="text" placeholder="Nome" />
+            <input type="email" name="email" placeholder="E-mail" required />
+            <button class="btn" type="submit">Quero me cadastrar</button>
+          </form>
+        </div>
+
+        <div class="informacoes">
+          <h4>Informações</h4>
+          <ul>
+            <li><a href="#">Quem Somos</a></li>
+            <li><a href="doacoes.html">Doações</a></li>
+            <li><a href="#">Chat</a></li>
+          </ul>
+        </div>
+
+        <div class="redes-sociais">
+          <h4>Redes Sociais</h4>
+          <div class="icones">
+            <a href="#" aria-label="Facebook">
+              <img
+                src="imagens/icones/icone-facebook.png"
+                alt="Ícone facebook"
+              />
+            </a>
+            <a href="#" aria-label="Instagram">
+              <img
+                src="imagens/icones/icone-instagram.png"
+                alt="Ícone instagram"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+      <p class="copy">
+        2025 © Quero Doar - Plataforma de Doações. Todos os direitos reservados.
+      </p>
+    </footer>
+  </body>
+</html>

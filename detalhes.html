@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detalhes | Quero Doar</title>
+    <!--CSS global usado em todas as páginas-->
+    <link rel="stylesheet" href="css/styles.css" />
+    <!--CSS página detalhes-->
+    <link rel="stylesheet" href="css/detalhes.css">
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=PT+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="menu">
+      <a class="logo" href="index.html">
+        <img src="imagens/logo/Logo.png" alt="Logo Quero Doar" />
+      </a>
+
+      <form class="search">
+        <div class="search-wrapper">
+          <!--Inclui os ícones como imagens na pasta, mas pode ser svg que dá para pegar no FigmaDesign, no modo desenvolvedor-->
+          <img
+            src="imagens/icones/icone-lupa.png"
+            alt="Ícone de lupa para busca"
+          />
+          <input type="search" placeholder="Buscar doações ..." />
+        </div>
+      </form>
+
+      <nav class="nav">
+        <a href="#">Quem Somos</a>
+        <a href="doacoes.html">Doações</a>
+        <a href="#">Chat</a>
+      </nav>
+
+      <div class="auth-actions">
+        <!-- link temporário, encaminha somente para o login-->
+        <a class="btn btn-login" href="perfil.html">Entrar</a>
+        <a class="btn btn-cadastro" href="login.html">Registrar-se</a>
+      </div>
+    </header>
+
+    <main class="container detalhe">
+      
+      <!-- Breadcrumbs -->
+      <nav>
+        <ul class="breadcrumb">
+          <li><a href="#">Início</a></li>
+          <li><a href="#">Doações</a></li>
+          <li><a href="#">Móveis</a></li>
+          <li>
+            <a href="#"><strong>Cadeiras</strong></a>
+          </li>
+        </ul>
+      </nav>
+
+      <section class="product">
+        <!-- Coluna da galeria -->
+        <div class="gallery">
+          <div class="stage">
+            <button class="nav-prev">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="32"
+                viewBox="0 0 16 32"
+                fill="none"
+              >
+                <path
+                  d="M16 2.86061L13.5733 0L0 16L13.5733 32L16 29.1394L4.85347 16L16 2.86061Z"
+                  fill="#000005"
+                />
+              </svg>
+            </button>
+            <img
+              src="imagens/produtos-doacao/imagem-cadeira.png"
+              alt="Cadeira de Madeira"
+            />
+            <button class="nav-next">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="32"
+                viewBox="0 0 16 32"
+                fill="none"
+              >
+                <path
+                  d="M0 29.4609L2.38811 32.3213L15.8802 16.1606L2.38811 0L0 2.86043L11.104 16.1606L0 29.4609Z"
+                  fill="#000005"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div class="thumbs">
+            <img src="imagens/produtos-doacao/imagem-cadeira.png" alt="thumb" />
+            <img
+              src="imagens/produtos-doacao/imagem-cadeira-1.jpg"
+              alt="thumb"
+            />
+            <img
+              src="imagens/produtos-doacao/imagem-cadeira-2.jpg"
+              alt="thumb"
+            />
+            <img
+              src="imagens/produtos-doacao/imagem-cadeira-3.jpg"
+              alt="thumb"
+            />
+          </div>
+        </div>
+
+        <!-- Coluna lateral de informações -->
+        <div class="info">
+          <div class="info-geral">
+            <h1 class="titulo">Cadeira de Madeira</h1>
+            <p class="localidade"> <!--coloquei ícone como svg-->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="10"
+                height="12"
+                viewBox="0 0 10 12"
+                fill="none"
+              >
+                <path
+                  d="M5.00008 0.5C7.26927 0.500036 9.03719 2.19 9.03719 4.2002C9.03714 4.87841 8.78931 5.68039 8.37801 6.53027C7.9703 7.37265 7.42124 8.22222 6.86433 8.98633C6.30847 9.749 5.75162 10.4171 5.33308 10.8945C5.20917 11.0359 5.09562 11.1587 5.00008 11.2637C4.90452 11.1587 4.79102 11.0359 4.66707 10.8945C4.24852 10.4171 3.69171 9.74904 3.13582 8.98633C2.57891 8.22222 2.02986 7.37266 1.62215 6.53027C1.21085 5.68039 0.963014 4.87841 0.962967 4.2002C0.962967 2.18998 2.73084 0.5 5.00008 0.5ZM5.00008 2.2002C3.86653 2.2002 2.87996 3.06041 2.87996 4.2002C2.88007 5.33988 3.8666 6.2002 5.00008 6.2002C6.13352 6.20016 7.12008 5.33986 7.12019 4.2002C7.12019 3.06044 6.13359 2.20023 5.00008 2.2002Z"
+                  stroke="#000005"
+                />
+              </svg>
+              Novo Hamburgo - RS
+            </p>
+          </div>
+          <p class="subtitulo">
+            Cadeira de madeira em ótimo estado, pouco uso.
+          </p>
+          <div class="botoes">
+            <button class="btn interesse">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="19"
+                height="17"
+                viewBox="0 0 19 17"
+                fill="none"
+              >
+                <path
+                  d="M3.4 6.8V17H0V6.8H3.4ZM6.8 17C6.34913 17 5.91673 16.8209 5.59792 16.5021C5.27911 16.1833 5.1 15.7509 5.1 15.3V6.8C5.1 6.3325 5.287 5.9075 5.6015 5.6015L11.1945 0L12.0955 0.901C12.325 1.1305 12.4695 1.445 12.4695 1.7935L12.444 2.0655L11.6365 5.95H17C17.4509 5.95 17.8833 6.12911 18.2021 6.44792C18.5209 6.76673 18.7 7.19913 18.7 7.65V9.35C18.7 9.571 18.6575 9.775 18.581 9.9705L16.014 15.963C15.759 16.575 15.1555 17 14.45 17H6.8ZM6.8 15.3H14.4755L17 9.35V7.65H9.5285L10.489 3.128L6.8 6.8255V15.3Z"
+                  fill="#FFFFFE"
+                />
+              </svg>
+              Tenho Interesse
+            </button>
+            <button class="btn compartilhar">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="17"
+                viewBox="0 0 16 17"
+                fill="none"
+              >
+                <path
+                  d="M12.8076 12.0221C12.1587 12.0221 11.5781 12.2783 11.1341 12.6796L5.04621 9.13611C5.0889 8.93973 5.12305 8.74335 5.12305 8.53842C5.12305 8.3335 5.0889 8.13712 5.04621 7.94073L11.0658 4.43144C11.5269 4.85836 12.1331 5.12305 12.8076 5.12305C14.225 5.12305 15.3692 3.97891 15.3692 2.56153C15.3692 1.14415 14.225 0 12.8076 0C11.3903 0 10.2461 1.14415 10.2461 2.56153C10.2461 2.76645 10.2803 2.96283 10.323 3.15922L4.30337 6.66851C3.84229 6.24159 3.23606 5.9769 2.56153 5.9769C1.14415 5.9769 0 7.12105 0 8.53842C0 9.9558 1.14415 11.0999 2.56153 11.0999C3.23606 11.0999 3.84229 10.8353 4.30337 10.4083L10.3827 13.9518C10.34 14.1311 10.3144 14.3189 10.3144 14.5153C10.3144 15.89 11.4329 17 12.8076 17C14.1823 17 15.3009 15.89 15.3009 14.5153C15.3009 13.1406 14.1823 12.0221 12.8076 12.0221ZM12.8076 1.70768C13.2772 1.70768 13.6615 2.09191 13.6615 2.56153C13.6615 3.03114 13.2772 3.41537 12.8076 3.41537C12.338 3.41537 11.9538 3.03114 11.9538 2.56153C11.9538 2.09191 12.338 1.70768 12.8076 1.70768ZM2.56153 9.39227C2.09191 9.39227 1.70768 9.00804 1.70768 8.53842C1.70768 8.06881 2.09191 7.68458 2.56153 7.68458C3.03114 7.68458 3.41537 8.06881 3.41537 8.53842C3.41537 9.00804 3.03114 9.39227 2.56153 9.39227ZM12.8076 15.3692C12.338 15.3692 11.9538 14.9849 11.9538 14.5153C11.9538 14.0457 12.338 13.6615 12.8076 13.6615C13.2772 13.6615 13.6615 14.0457 13.6615 14.5153C13.6615 14.9849 13.2772 15.3692 12.8076 15.3692Z"
+                  fill="#000005"
+                />
+              </svg>
+              Compartilhar
+            </button>
+          </div>
+        </div>
+      </section>
+     <!-- Descrição -->
+     <section class="desc">
+      <h3>Descrição</h3>
+      <p>
+        Cadeira de madeira em ótimo estado, pouco uso. Material resistente
+        e confortável, fabricada em madeira maciça. Sem defeitos, riscos
+        ou marcas de uso significativas.
+      </p>
+      <ul>
+        <li><strong>Tempo de uso:</strong> Mais de 3 anos</li>
+        <li><strong>Tipo de retirada:</strong> A combinar</li>
+      </ul>
+    </section>
+
+    <!-- Doador -->
+    <section class="donor">
+      
+      <!-- Denúncia -->
+      <div class="report">
+        <p>
+          Anúncio duvidoso? Denuncie.
+          <a href="#" class="report-link"> Quero denunciar</a>
+        </p>
+      </div>
+      <h3>Informações do doador(a)</h3>
+      <div class="donor__box">
+        <img
+          src="imagens/usuario/foto-perfil.png"
+          alt="Foto de Marília"
+        />
+        <div>
+          <strong>Marília</strong>
+          <p>Novo Hamburgo - RS</p>
+        </div>
+        <a class="btn-mensagem" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="11" viewBox="0 0 13 11" fill="none">
+          <path d="M13 1.3C13 0.585 12.415 0 11.7 0H1.3C0.585 0 0 0.585 0 1.3V9.1C0 9.815 0.585 10.4 1.3 10.4H11.7C12.415 10.4 13 9.815 13 9.1V1.3ZM11.7 1.3L6.5 4.55L1.3 1.3H11.7ZM11.7 9.1H1.3V2.6L6.5 5.85L11.7 2.6V9.1Z" fill="#FFFFFE"/>
+        </svg>Enviar mensagem</a>
+      </div>
+    </section>
+  </div>
+</main>
+   <!-- Footer -->
+   <footer>
+    <div class="footer-container">
+      <div class="newsletter">
+        <h3>Cadastre-se em nossa newsletter:</h3>
+        <form>
+          <input type="text" placeholder="Nome" />
+          <input type="email" name="email" placeholder="E-mail" required />
+          <button class="btn" type="submit">Quero me cadastrar</button>
+        </form>
+      </div>
+
+      <div class="informacoes">
+        <h4>Informações</h4>
+        <ul>
+          <li><a href="#">Quem Somos</a></li>
+          <li><a href="doacoes.html">Doações</a></li>
+          <li><a href="#">Chat</a></li>
+        </ul>
+      </div>
+
+      <div class="redes-sociais">
+        <h4>Redes Sociais</h4>
+        <div class="icones">
+          <a href="#" aria-label="Facebook">
+            <img
+              src="imagens/icones/icone-facebook.png"
+              alt="Ícone facebook"
+            />
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img
+              src="imagens/icones/icone-instagram.png"
+              alt="Ícone instagram"
+            />
+          </a>
+        </div>
+      </div>
+    </div>
+    <p class="copy">
+      2025 © Quero Doar - Plataforma de Doações. Todos os direitos reservados.
+    </p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!-- Polo: Novo Hamburgo
+Integrantes:  Gabriela Bueno dos Passos Teixeira, Karina Bueno dos Passos Teixeira, Rosélia Machado Pedra e Thainá Tuanne Borges da Silva -->
+
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página Inicial | Quero Doar</title>
+    <!--CSS global usado em todas as páginas-->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=PT+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="menu">
+      <a class="logo" href="index.html">
+        <img src="imagens/logo/Logo.png" alt="Logo Quero Doar" />
+      </a>
+
+      <form class="search">
+        <div class="search-wrapper">
+          <!--Inclui os ícones como imagens na pasta, mas pode ser svg que dá para pegar no FigmaDesign, no modo desenvolvedor-->
+          <img
+            src="imagens/icones/icone-lupa.png"
+            alt="Ícone de lupa para busca"
+          />
+          <input type="search" placeholder="Buscar doações ..." />
+        </div>
+      </form>
+
+      <nav class="nav">
+        <a href="#">Quem Somos</a>
+        <a href="doacoes.html">Doações</a>
+        <a href="#">Chat</a>
+      </nav>
+
+      <div class="auth-actions">
+        <!-- link temporário, encaminha somente para o login-->
+        <a class="btn btn-login" href="perfil.html">Entrar</a>
+        <a class="btn btn-cadastro" href="login.html">Registrar-se</a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Conecte-se à plataforma que une quem doa com quem precisa.</h1>
+      <p>
+        Uma plataforma onde cada doação faz a diferença. Ajude quem precisa ou
+        encontre o que você está procurando.
+      </p>
+      <a class="btn btn-comecar" href="#">
+        Começar a doar
+        <img
+          src="imagens/icones/icone-seta.png"
+          alt="ícone Seta para direita"
+        />
+      </a>
+    </section>
+
+    <main>
+      <!-- Como Funciona -->
+      <section class="como-funciona">
+        <h2>Como Funciona</h2>
+        <p>
+          Nossa plataforma conecta pessoas generosas com quem precisa, de forma
+          simples e transparente.
+        </p>
+
+        <div class="grid">
+          <div class="card">
+            <img
+              src="imagens/icones/icone-cadastrar.png"
+              alt="Ícone cadastre-se"
+            />
+            <h3>Cadastre-se</h3>
+            <p>
+              Crie sua conta gratuita e comece a fazer parte da comunidade que
+              transforma vidas.
+            </p>
+          </div>
+
+          <div class="card">
+            <img
+              src="imagens/icones/icone-publicar.png"
+              alt="Ícone publique ou encontre"
+            />
+            <h3>Publique ou Encontre</h3>
+            <p>
+              Publique itens que não usa mais ou encontre doações disponíveis na
+              sua região.
+            </p>
+          </div>
+
+          <div class="card">
+            <img
+              src="imagens/icones/icone-coracao.png"
+              alt="Ícone faça a diferença"
+            />
+            <h3>Faça a Diferença</h3>
+            <p>Complete a doação e ajude alguém que precisa.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categorias -->
+      <section class="categorias">
+        <h2>Categorias em Destaque</h2>
+        <p>Encontre doações ou publique seus itens no local certo.</p>
+        <div class="grid-categorias">
+          <a class="chip moveis" href="doacoes.html">
+            <!-- link temporário, não separa as categorias, vai somente para todas as doações-->
+            MÓVEIS <small>Sofás, mesas, cadeiras e mais</small>
+          </a>
+          <a class="chip eletronicos" href="doacoes.html">
+            ELETRÔNICOS <small>Celulares, notebooks, tablets e mais</small>
+          </a>
+          <a class="chip eletrodomesticos" href="doacoes.html">
+            ELETRODOMÉSTICOS
+            <small>Geladeiras, fogões, micro-ondas e mais</small>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div class="newsletter">
+          <h3>Cadastre-se em nossa newsletter:</h3>
+          <form>
+            <input type="text" placeholder="Nome" />
+            <input type="email" name="email" placeholder="E-mail" required />
+            <button class="btn" type="submit">Quero me cadastrar</button>
+          </form>
+        </div>
+
+        <div class="informacoes">
+          <h4>Informações</h4>
+          <ul>
+            <li><a href="#">Quem Somos</a></li>
+            <li><a href="doacoes.html">Doações</a></li>
+            <li><a href="#">Chat</a></li>
+          </ul>
+        </div>
+
+        <div class="redes-sociais">
+          <h4>Redes Sociais</h4>
+          <div class="icones">
+            <a href="#" aria-label="Facebook">
+              <img
+                src="imagens/icones/icone-facebook.png"
+                alt="Ícone facebook"
+              />
+            </a>
+            <a href="#" aria-label="Instagram">
+              <img
+                src="imagens/icones/icone-instagram.png"
+                alt="Ícone instagram"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+      <p class="copy">
+        2025 © Quero Doar - Plataforma de Doações. Todos os direitos reservados.
+      </p>
+    </footer>
+  </body>
+</html>
